@@ -258,3 +258,7 @@ For questions and support:
 ---
 
 **Built for high-performance AI inference**
+
+**AI Disclosure**
+- This README was generated with AI
+
